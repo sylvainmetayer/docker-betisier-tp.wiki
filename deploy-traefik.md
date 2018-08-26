@@ -34,6 +34,14 @@
     ```bash
     sudo systemctl start traefik
     ```
+- Check traefik is alive
+
+    ```bash
+    curl http://localhost:8082/ping
+    sudo netstat -nlpt
+    ```
+    It should return `OK` for the first command and you should see traefik listening on 3 port with the second one.
+
 - Start container
 
     ```bash
