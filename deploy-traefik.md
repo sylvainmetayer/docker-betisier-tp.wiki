@@ -6,10 +6,11 @@
 
 - Grab the latest release for your system at [Traefik repository](https://github.com/containous/traefik/releases/latest)
 
-- Move it to `/usr/bin`
+- Move it to `/usr/bin` and make it executable
 
     ```bash
     sudo mv traefik /usr/bin/traefik
+    sudo chmod +x /usr/bin/traefik
     ```
 
 - Copy configuration file to `/etc`
