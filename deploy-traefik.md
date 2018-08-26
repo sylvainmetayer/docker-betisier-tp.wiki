@@ -21,6 +21,7 @@
 - Allow traefik to access ports <1024
 
     ```bash
+    sudo apt install libcap2-bin
     sudo setcap 'cap_net_bind_service=+ep' $(which traefik)
     ```
 - Copy service file in `/etc/systemd/system`
